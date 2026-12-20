@@ -6,20 +6,175 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		31CC01C8301B8E0E007E7268 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 31CC01C7301B8E0E007E7268 /* WidgetKit.framework */; };
+		31CC01CA301B8E0E007E7268 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 31CC01C9301B8E0E007E7268 /* SwiftUI.framework */; };
+		31CC01D9301B8E0F007E7268 /* CGMateWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 31CC01C5301B8E0E007E7268 /* CGMateWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5A1E00000000000000000010 /* CGMateWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 5A1E00000000000000000003 /* CGMateWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5A1E00000000000000000011 /* CGMateWatchWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 5A1E00000000000000000004 /* CGMateWatchWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		31CC01D7301B8E0F007E7268 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31CCFDE530198907007E7268 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31CC01C4301B8E0E007E7268;
+			remoteInfo = CGMateWidgetExtension;
+		};
+		5A1E00000000000000000012 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31CCFDE530198907007E7268 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A1E00000000000000000001;
+			remoteInfo = CGMateWatch;
+		};
+		5A1E00000000000000000013 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31CCFDE530198907007E7268 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5A1E00000000000000000002;
+			remoteInfo = CGMateWatchWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		31CC01DE301B8E0F007E7268 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				31CC01D9301B8E0F007E7268 /* CGMateWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000E /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				5A1E00000000000000000010 /* CGMateWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000F /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				5A1E00000000000000000011 /* CGMateWatchWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		31CC01C5301B8E0E007E7268 /* CGMateWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CGMateWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		31CC01C7301B8E0E007E7268 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		31CC01C9301B8E0E007E7268 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		31CC01DF301B8E2D007E7268 /* CGMateWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CGMateWidgetExtension.entitlements; sourceTree = "<group>"; };
 		31CCFDED30198907007E7268 /* CGMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CGMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A1E00000000000000000003 /* CGMateWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CGMateWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A1E00000000000000000004 /* CGMateWatchWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CGMateWatchWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A1E0000000000000000001C /* CGMateWatch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CGMateWatch.entitlements; sourceTree = "<group>"; };
+		5A1E0000000000000000001D /* CGMateWatchWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CGMateWatchWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3109F65F303CE77C001A9E5E /* Exceptions for "CGMate" folder in "CGMateWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"cgmate-icon.icon",
+			);
+			target = 31CC01C4301B8E0E007E7268 /* CGMateWidgetExtension */;
+		};
+		31CC01DA301B8E0F007E7268 /* Exceptions for "CGMateWidget" folder in "CGMateWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 31CC01C4301B8E0E007E7268 /* CGMateWidgetExtension */;
+		};
+		31CC05AC3020C69A007E7268 /* Exceptions for "CGMate" folder in "CGMate" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 31CCFDEC30198907007E7268 /* CGMate */;
+		};
+		5A1E00000000000000000007 /* Exceptions for "CGMateWatchWidget" folder in "CGMateWatchWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5A1E00000000000000000002 /* CGMateWatchWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		31CC01CB301B8E0E007E7268 /* CGMateWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				31CC01DA301B8E0F007E7268 /* Exceptions for "CGMateWidget" folder in "CGMateWidgetExtension" target */,
+			);
+			path = CGMateWidget;
+			sourceTree = "<group>";
+		};
 		31CCFDEF30198907007E7268 /* CGMate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				31CC05AC3020C69A007E7268 /* Exceptions for "CGMate" folder in "CGMate" target */,
+				3109F65F303CE77C001A9E5E /* Exceptions for "CGMate" folder in "CGMateWidgetExtension" target */,
+			);
 			path = CGMate;
+			sourceTree = "<group>";
+		};
+		5A1E00000000000000000005 /* CGMateWatch */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CGMateWatch;
+			sourceTree = "<group>";
+		};
+		5A1E00000000000000000006 /* CGMateWatchWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5A1E00000000000000000007 /* Exceptions for "CGMateWatchWidget" folder in "CGMateWatchWidgetExtension" target */,
+			);
+			path = CGMateWatchWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		31CC01C2301B8E0E007E7268 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31CC01CA301B8E0E007E7268 /* SwiftUI.framework in Frameworks */,
+				31CC01C8301B8E0E007E7268 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		31CCFDEA30198907007E7268 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E00000000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -29,10 +184,26 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		31CC01C6301B8E0E007E7268 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				31CC01C7301B8E0E007E7268 /* WidgetKit.framework */,
+				31CC01C9301B8E0E007E7268 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		31CCFDE430198907007E7268 = {
 			isa = PBXGroup;
 			children = (
+				31CC01DF301B8E2D007E7268 /* CGMateWidgetExtension.entitlements */,
+				5A1E0000000000000000001C /* CGMateWatch.entitlements */,
+				5A1E0000000000000000001D /* CGMateWatchWidgetExtension.entitlements */,
+				5A1E00000000000000000005 /* CGMateWatch */,
+				5A1E00000000000000000006 /* CGMateWatchWidget */,
 				31CCFDEF30198907007E7268 /* CGMate */,
+				31CC01CB301B8E0E007E7268 /* CGMateWidget */,
+				31CC01C6301B8E0E007E7268 /* Frameworks */,
 				31CCFDEE30198907007E7268 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +212,9 @@
 			isa = PBXGroup;
 			children = (
 				31CCFDED30198907007E7268 /* CGMate.app */,
+				31CC01C5301B8E0E007E7268 /* CGMateWidgetExtension.appex */,
+				5A1E00000000000000000003 /* CGMateWatch.app */,
+				5A1E00000000000000000004 /* CGMateWatchWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +222,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		31CC01C4301B8E0E007E7268 /* CGMateWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31CC01DB301B8E0F007E7268 /* Build configuration list for PBXNativeTarget "CGMateWidgetExtension" */;
+			buildPhases = (
+				31CC01C1301B8E0E007E7268 /* Sources */,
+				31CC01C2301B8E0E007E7268 /* Frameworks */,
+				31CC01C3301B8E0E007E7268 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				31CC01CB301B8E0E007E7268 /* CGMateWidget */,
+			);
+			name = CGMateWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = CGMateWidgetExtension;
+			productReference = 31CC01C5301B8E0E007E7268 /* CGMateWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		31CCFDEC30198907007E7268 /* CGMate */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 31CCFDF830198909007E7268 /* Build configuration list for PBXNativeTarget "CGMate" */;
@@ -55,10 +251,14 @@
 				31CCFDE930198907007E7268 /* Sources */,
 				31CCFDEA30198907007E7268 /* Frameworks */,
 				31CCFDEB30198907007E7268 /* Resources */,
+				31CC01DE301B8E0F007E7268 /* Embed Foundation Extensions */,
+				5A1E0000000000000000000E /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				31CC01D8301B8E0F007E7268 /* PBXTargetDependency */,
+				5A1E00000000000000000014 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				31CCFDEF30198907007E7268 /* CGMate */,
@@ -70,6 +270,52 @@
 			productReference = 31CCFDED30198907007E7268 /* CGMate.app */;
 			productType = "com.apple.product-type.application";
 		};
+		5A1E00000000000000000001 /* CGMateWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A1E00000000000000000016 /* Build configuration list for PBXNativeTarget "CGMateWatch" */;
+			buildPhases = (
+				5A1E00000000000000000008 /* Sources */,
+				5A1E00000000000000000009 /* Frameworks */,
+				5A1E0000000000000000000A /* Resources */,
+				5A1E0000000000000000000F /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A1E00000000000000000015 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5A1E00000000000000000005 /* CGMateWatch */,
+			);
+			name = CGMateWatch;
+			packageProductDependencies = (
+			);
+			productName = CGMateWatch;
+			productReference = 5A1E00000000000000000003 /* CGMateWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5A1E00000000000000000002 /* CGMateWatchWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5A1E00000000000000000017 /* Build configuration list for PBXNativeTarget "CGMateWatchWidgetExtension" */;
+			buildPhases = (
+				5A1E0000000000000000000B /* Sources */,
+				5A1E0000000000000000000C /* Frameworks */,
+				5A1E0000000000000000000D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5A1E00000000000000000006 /* CGMateWatchWidget */,
+			);
+			name = CGMateWatchWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = CGMateWatchWidgetExtension;
+			productReference = 5A1E00000000000000000004 /* CGMateWatchWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -80,7 +326,16 @@
 				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
+					31CC01C4301B8E0E007E7268 = {
+						CreatedOnToolsVersion = 26.6;
+					};
 					31CCFDEC30198907007E7268 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					5A1E00000000000000000001 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+					5A1E00000000000000000002 = {
 						CreatedOnToolsVersion = 26.6;
 					};
 				};
@@ -100,12 +355,36 @@
 			projectRoot = "";
 			targets = (
 				31CCFDEC30198907007E7268 /* CGMate */,
+				31CC01C4301B8E0E007E7268 /* CGMateWidgetExtension */,
+				5A1E00000000000000000001 /* CGMateWatch */,
+				5A1E00000000000000000002 /* CGMateWatchWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		31CC01C3301B8E0E007E7268 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		31CCFDEB30198907007E7268 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -115,7 +394,28 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		31CC01C1301B8E0E007E7268 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		31CCFDE930198907007E7268 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E00000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5A1E0000000000000000000B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -124,7 +424,87 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		31CC01D8301B8E0F007E7268 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31CC01C4301B8E0E007E7268 /* CGMateWidgetExtension */;
+			targetProxy = 31CC01D7301B8E0F007E7268 /* PBXContainerItemProxy */;
+		};
+		5A1E00000000000000000014 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5A1E00000000000000000001 /* CGMateWatch */;
+			targetProxy = 5A1E00000000000000000012 /* PBXContainerItemProxy */;
+		};
+		5A1E00000000000000000015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5A1E00000000000000000002 /* CGMateWatchWidgetExtension */;
+			targetProxy = 5A1E00000000000000000013 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		31CC01DC301B8E0F007E7268 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = CGMateWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMateWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CGMateWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.CGMateWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		31CC01DD301B8E0F007E7268 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = CGMateWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMateWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = CGMateWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.CGMateWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		31CCFDF630198909007E7268 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -249,13 +629,22 @@
 		31CCFDF930198909007E7268 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "cgmate-icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CGMate/CGMate.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PQ7XNTWV75;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMate/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "CGMate uses the camera to let you photograph meals for logging.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "CGMate uses Face ID to keep your glucose data private.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "CGMate reads your workouts, weight and steps so your coach can explain glucose patterns.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "CGMate talks to your CGMate Display on your home Wi-Fi to change its settings.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "CGMate uses the microphone so you can dictate meals and questions.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "CGMate turns your speech into text when you dictate meals and questions.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -281,13 +670,22 @@
 		31CCFDFA30198909007E7268 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "cgmate-icon";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CGMate/CGMate.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PQ7XNTWV75;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMate/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "CGMate uses the camera to let you photograph meals for logging.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "CGMate uses Face ID to keep your glucose data private.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "CGMate reads your workouts, weight and steps so your coach can explain glucose patterns.";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "CGMate talks to your CGMate Display on your home Wi-Fi to change its settings.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "CGMate uses the microphone so you can dictate meals and questions.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "CGMate turns your speech into text when you dictate meals and questions.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -310,9 +708,116 @@
 			};
 			name = Release;
 		};
+		5A1E00000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CGMateWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CGMate;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = CGMate.CGMate;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		5A1E00000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = CGMateWatch.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = CGMate;
+				INFOPLIST_KEY_WKApplication = YES;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = CGMate.CGMate;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
+		5A1E0000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CGMateWatchWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMateWatchWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CGMate Glucose";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.watchkitapp.CGMateWatchWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Debug;
+		};
+		5A1E0000000000000000001B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CGMateWatchWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PQ7XNTWV75;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CGMateWatchWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CGMate Glucose";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = CGMate.CGMate.watchkitapp.CGMateWatchWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 11.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		31CC01DB301B8E0F007E7268 /* Build configuration list for PBXNativeTarget "CGMateWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31CC01DC301B8E0F007E7268 /* Debug */,
+				31CC01DD301B8E0F007E7268 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		31CCFDE830198907007E7268 /* Build configuration list for PBXProject "CGMate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -327,6 +832,24 @@
 			buildConfigurations = (
 				31CCFDF930198909007E7268 /* Debug */,
 				31CCFDFA30198909007E7268 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A1E00000000000000000016 /* Build configuration list for PBXNativeTarget "CGMateWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1E00000000000000000018 /* Debug */,
+				5A1E00000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5A1E00000000000000000017 /* Build configuration list for PBXNativeTarget "CGMateWatchWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A1E0000000000000000001A /* Debug */,
+				5A1E0000000000000000001B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
