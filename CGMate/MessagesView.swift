@@ -662,6 +662,8 @@ struct MealCard: View {
                     MealStat(label: "Fiber", value: totalFiber, unit: "g")
                 }
             }
+            MealAbsorptionBadge(carbs: totalCarbs, fat: totalFat, protein: totalProtein, fiber: totalFiber)
+                .frame(maxWidth: .infinity, alignment: .trailing)
         }
     }
     

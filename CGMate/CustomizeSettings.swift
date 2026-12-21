@@ -49,7 +49,6 @@ struct CustomizeSection: View {
 // MARK: CGMate+ Features Settings
 
 struct CGMatePlusSettingsView: View {
-    @Environment(AppModel.self) private var appModel
     @AppStorage(CGMatePlusKeys.preBolusCountdown) private var preBolusCountdown = true
     @AppStorage(CGMatePlusKeys.preBolusMinutes) private var preBolusMinutes = 15
     @AppStorage(CGMatePlusKeys.mealCheckIn) private var mealCheckIn = true
@@ -58,19 +57,13 @@ struct CGMatePlusSettingsView: View {
     @AppStorage(CGMatePlusKeys.siteSensorTracker) private var siteSensorTracker = true
     @AppStorage(CGMatePlusKeys.exerciseChips) private var exerciseChips = true
     @AppStorage(CGMatePlusKeys.weeklySnapshot) private var weeklySnapshot = true
+    @AppStorage(ImageCompressionMode.storageKey) private var compressionMode: ImageCompressionMode = .eco
+    @AppStorage(CarbeticFeatureKeys.absorptionBadge) private var showAbsorptionBadge = true
+    @AppStorage(CarbeticFeatureKeys.multiAngleScan) private var multiAngleScan = true
+    @AppStorage(CarbeticFeatureKeys.recipeLookup) private var recipeLookup = true
 
     var body: some View {
         Form {
-            Section("Live Activity & Dynamic Island") {
-                Toggle("Live BG + TIR Dynamic Island", isOn: Binding(
-                    get: { appModel.liveActivityEnabled },
-                    set: {
-                        appModel.liveActivityEnabled = $0
-                        appModel.syncLiveActivity()
-                    }
-                ))
-            }
-
             Section("Home Screen Cards") {
                 Toggle("Hypo / Rescue Carb Card", isOn: $hypoCard)
                 Toggle("2-Hour Meal Check-In Card", isOn: $mealCheckIn)
@@ -86,12 +79,29 @@ struct CGMatePlusSettingsView: View {
             } header: {
                 Text("Pre-Bolus Timer")
             } footer: {
-                Text("Automatically starts a countdown on Home when you tap Copy & Open Trio.")
+                Text("Automatically starts a countdown on Home when you copy carbs to your insulin app.")
             }
 
-            Section("Food & Reports") {
+            Section {
                 Toggle("Nearby Restaurant Recall (Location)", isOn: $nearbyPlaces)
                 Toggle("7-Day Endo Snapshot in Statistics", isOn: $weeklySnapshot)
+                Toggle("Absorption Time & FPU Badge", isOn: $showAbsorptionBadge)
+                Toggle("Multi-Angle Meal Scan", isOn: $multiAngleScan)
+                Toggle("Recipe Link / Text Lookup", isOn: $recipeLookup)
+            } header: {
+                Text("Food & Reports")
+            }
+
+            Section {
+                Picker("Photo Compression", selection: $compressionMode) {
+                    ForEach(ImageCompressionMode.allCases) { mode in
+                        Text(mode.displayName).tag(mode)
+                    }
+                }
+            } header: {
+                Text("AI Token & Credit Saver")
+            } footer: {
+                Text("Eco (512px) cuts vision tokens by ~70–80% while keeping meal items recognizable.")
             }
         }
         .contentMargins(.bottom, TabBarLayout.clearance, for: .scrollContent)

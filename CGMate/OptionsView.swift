@@ -187,9 +187,9 @@ struct OptionsView: View {
                     NavigationLink { SiriSettingsView() } label: { Label("Siri & Shortcuts", systemImage: "mic") }
                 }
 
-                Section("CGMate+ & Trio Handoff") {
-                    NavigationLink { CGMatePlusSettingsView() } label: { Label("CGMate+ Features & Live Activity", systemImage: "sparkles.rectangle.stack") }
+                Section("Insulin App & CGMate+") {
                     NavigationLink { InsulinAppHandoffSettingsView() } label: { Label("Insulin App Handoff", systemImage: "arrow.up.forward.app") }
+                    NavigationLink { CGMatePlusSettingsView() } label: { Label("CGMate+ Features", systemImage: "sparkles.rectangle.stack") }
                     NavigationLink { MiddleTabSettingsView() } label: { Label("Middle Tab Layout", systemImage: "rectangle.grid.1x2") }
                 }
 

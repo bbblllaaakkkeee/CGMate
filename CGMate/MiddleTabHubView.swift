@@ -12,12 +12,16 @@ struct MiddleTabHubView: View {
     @Environment(AppModel.self) private var appModel
     @AppStorage(MiddleTabStyle.storageKey) private var style: MiddleTabStyle = .actionHub
     @AppStorage(CGMatePlusKeys.nearbyPlaces) private var nearbyEnabled = true
+    @AppStorage(CarbeticFeatureKeys.multiAngleScan) private var multiAngleEnabled = true
+    @AppStorage(CarbeticFeatureKeys.recipeLookup) private var recipeEnabled = true
     private let nearbyManager = NearbyPlacesManager.shared
     @State private var selectedPlace: CGMateNearbyPlace?
 
     @State private var navigationPath = NavigationPath()
     @State private var showBarcodeScanner = false
     @State private var showMealLibrary = false
+    @State private var showMultiAngleScan = false
+    @State private var showRecipeLookup = false
     @State private var showHistorySheet = false
     @State private var showRecentlyCleared = false
     @State private var showStylePicker = false
@@ -127,6 +131,20 @@ struct MiddleTabHubView: View {
                 .sheet(isPresented: $showMealLibrary) {
                     MealLibraryView()
                 }
+                .sheet(isPresented: $showMultiAngleScan) {
+                    MultiAngleMealScannerSheet { prompt, firstImage, extraImages in
+                        appModel.startNewConversation()
+                        if let id = appModel.activeConversationID {
+                            navigationPath.append(id)
+                            Task {
+                                await appModel.sendMessage(prompt, imageData: firstImage, extraImages: extraImages)
+                            }
+                        }
+                    }
+                }
+                .sheet(isPresented: $showRecipeLookup) {
+                    RecipeLookupSheet()
+                }
                 .sheet(isPresented: $showHistorySheet) {
                     ConversationListView()
                 }
@@ -159,7 +177,8 @@ struct MiddleTabHubView: View {
     private var actionHubBody: some View {
         List {
             Section {
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                VStack(spacing: 10) {
+                    LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
                     actionTile(
                         title: "Snap Meal",
                         subtitle: "Photo carb & macro AI",
@@ -192,6 +211,22 @@ struct MiddleTabHubView: View {
                     ) {
                         openNewChat(withCamera: false)
                     }
+                }
+
+                if multiAngleEnabled || recipeEnabled {
+                    HStack(spacing: 8) {
+                        if multiAngleEnabled {
+                            glassPill("Multi-Angle Scan", icon: "camera.metering.multispot", tint: appModel.selectedTheme.color) {
+                                showMultiAngleScan = true
+                            }
+                        }
+                        if recipeEnabled {
+                            glassPill("Recipe Link", icon: "link", tint: nil) {
+                                showRecipeLookup = true
+                            }
+                        }
+                    }
+                }
                 }
                 .listRowInsets(EdgeInsets(top: 6, leading: 16, bottom: 6, trailing: 16))
                 .listRowBackground(Color.clear)
@@ -366,11 +401,18 @@ struct MiddleTabHubView: View {
                             glassPill("Photo AI", icon: "camera.fill", tint: appModel.selectedTheme.color) {
                                 openNewChat(withCamera: true)
                             }
+                            if multiAngleEnabled {
+                                glassPill("3-Angle", icon: "camera.metering.multispot", tint: nil) {
+                                    showMultiAngleScan = true
+                                }
+                            }
                             glassPill("Barcode", icon: "barcode.viewfinder", tint: nil) {
                                 showBarcodeScanner = true
                             }
-                            glassPill("Saved", icon: "star.fill", tint: nil) {
-                                showMealLibrary = true
+                            if recipeEnabled {
+                                glassPill("Recipe", icon: "link", tint: nil) {
+                                    showRecipeLookup = true
+                                }
                             }
                         }
 

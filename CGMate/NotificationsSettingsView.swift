@@ -42,6 +42,20 @@ struct NotificationsSettingsView: View {
     var body: some View {
         List {
             Section {
+                Toggle("Live BG + TIR Dynamic Island", isOn: Binding(
+                    get: { appModel.liveActivityEnabled },
+                    set: {
+                        appModel.liveActivityEnabled = $0
+                        appModel.syncLiveActivity()
+                    }
+                ))
+            } header: {
+                Text("Live Activity & Dynamic Island")
+            } footer: {
+                Text("Shows your live glucose, trend arrow, and Today's Time in Range on the Lock Screen and Dynamic Island.")
+            }
+
+            Section {
                 Toggle("Glucose Notifications", isOn: $periodicEnabled)
                     .onChange(of: periodicEnabled) { _, isOn in
                         if isOn {
